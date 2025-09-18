@@ -1,0 +1,107 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  background-color: hsl(30, 38%, 92%);
+}
+.PPC {
+    display: flex;
+    background-color: white;
+    border-radius: 1rem;
+    max-width: 600px;
+    margin: 5rem auto;
+    overflow: hidden;
+}
+.PPC img {
+    width: 50%;
+    object-fit: cover;
+}
+ h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  color: hsl(228, 12%, 48%);
+}
+h1,.price{
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+}
+p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: hsl(228, 12%, 48%);
+  line-height: 1.5;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+    color: hsl(158, 36%, 37%);
+}
+.old-price{
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+}
+.Description {
+    color: hsl(228, 12%, 48%);
+    line-height: 1.5;
+}
+.PPC .content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s, transform 0.2s;
+}
+.cart-btn:hover {
+  background-color: hsl(158, 36%, 25%);
+  transform: scale(1.2);
+}
+.cart-btn .icon {
+    width: 16px;
+    height: 16px;
+    gap: 5rem;
+}
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+    .attribution a { 
+        color: hsl(228, 45%, 44%); 
+    }
+
+
+    @media (max-width: 768px) {
+  .PPC {
+    flex-direction: column;   /* image top, text below */
+    max-width: 90%;
+  }
+
+  .PPC img {
+    width: 100%;
+    height: auto;
+  }
+}
